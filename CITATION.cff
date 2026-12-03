@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or the expert rules, please cite the ICDSEC 2026 paper."
+title: "FLXAI: Hybrid Rule-Augmented Federated Intrusion Detection at the Edge"
+type: software
+authors:
+  - family-names: Chang
+    given-names: Victor
+    affiliation: "Aston Business School, Aston University, UK"
+    email: v.chang1@aston.ac.uk
+  - family-names: Ganatra
+    given-names: Meghana
+    affiliation: "Aston Business School, Aston University, UK"
+  - family-names: Golightly
+    given-names: Lewis
+    affiliation: "Teesside University, UK"
+  - family-names: Huang
+    given-names: Weihang
+    affiliation: "University of Birmingham, UK"
+    email: huang_weihang@outlook.com
+  - family-names: Wang
+    given-names: Hai
+    affiliation: "School of Computer Science and Digital Technologies, Aston University, UK"
+  - family-names: Hu
+    given-names: Bin
+    affiliation: "Xiangtan University, China; Changsha Normal University, China"
+repository-code: "https://github.com/Weihang-Huang/FLXAI"
+abstract: >-
+  Reference implementation and result files for a protocol-controlled study of federated
+  intrusion detection on NSL-KDD: a binary FedAvg detector evaluated on the official
+  open-world test set and on a random 80/20 split, a hybrid detector that combines XGBoost
+  with twelve expert connection-signature rules, a per-site measure of explanation
+  stability, and an edge-cost account.
+keywords:
+  - federated learning
+  - intrusion detection
+  - edge computing
+  - explainable AI
+  - non-IID data
+  - NSL-KDD
+year: 2026

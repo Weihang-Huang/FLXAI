@@ -1,0 +1,19 @@
+# data and large artefacts
+data/
+results/runs/**/*.npz
+results/runs/**/*.pt
+results/runs/**/*.joblib
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

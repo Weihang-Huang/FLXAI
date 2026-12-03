@@ -1,0 +1,72 @@
+# Primary replication configuration (documentation mirror of the CLI defaults).
+data:
+  files:
+    - KDDTrain+.txt
+    - KDDTest+.txt
+  categorical:
+    - protocol_type
+    - service
+    - flag
+
+preprocessing:
+  primary:
+    one_hot: true
+    scale: minmax
+    log_features: []
+    pca_components: 10
+  secondary:
+    one_hot: true
+    scale: minmax
+    log_features: [duration, src_bytes, dst_bytes]
+    pca_components: null
+
+split:
+  primary: random_stratified_80_20
+  secondary: official_kddtest_plus
+  seeds: [0, 1, 2, 3, 4]
+
+centralized:
+  models: [sklr, rf, xgb, dnn, ae, lstm]
+  dnn_hidden: [160, 128]
+  dnn_epochs: 40
+  compact_dnn_hidden: [64, 32]
+  rf_trees: 100
+  xgb_trees: 200
+  lstm_epochs: 20
+  ae_epochs: 20
+
+federated:
+  clients: 10
+  participation: 1.0
+  rounds: 20
+  local_epochs: 2
+  batch_size: 128
+  optimizer: sgd
+  learning_rate: 0.1
+  fedprox_mu: [0.01, 0.1]
+  fedma: activation_matched_hungarian
+  partitions:
+    - iid
+    - dirichlet: [0.5, 0.1]
+
+xai:
+  shap:
+    explain_records: 150
+    background_records: 50
+    nsamples: 500
+  lime:
+    instances: 30
+    samples: 5000
+  permutation:
+    repeats: 5
+    test_records: 5000
+  stability:
+    client_records: 3000
+  deletion:
+    ks: [0, 1, 2, 3, 5, 10, 15]
+    random_rankings: 20
+
+edge_cost:
+  threads: 1
+  local_sizes: [1000, 5000, 12600]
+  inference_batch: 1024

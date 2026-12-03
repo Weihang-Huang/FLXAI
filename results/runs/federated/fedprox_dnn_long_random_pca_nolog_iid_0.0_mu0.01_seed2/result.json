@@ -1,0 +1,474 @@
+{
+  "algorithm": "fedprox",
+  "alpha": 0.0,
+  "batch_size": 128,
+  "client_stats": [
+    {
+      "attack_share": 0.4645763048223854,
+      "client": 0,
+      "size": 10078
+    },
+    {
+      "attack_share": 0.4645763048223854,
+      "client": 1,
+      "size": 10078
+    },
+    {
+      "attack_share": 0.4720182575907918,
+      "client": 2,
+      "size": 10078
+    },
+    {
+      "attack_share": 0.4638817225640008,
+      "client": 3,
+      "size": 10078
+    },
+    {
+      "attack_share": 0.46993451081563803,
+      "client": 4,
+      "size": 10078
+    },
+    {
+      "attack_share": 0.46011113316134156,
+      "client": 5,
+      "size": 10078
+    },
+    {
+      "attack_share": 0.46507243500694584,
+      "client": 6,
+      "size": 10078
+    },
+    {
+      "attack_share": 0.4586227426076602,
+      "client": 7,
+      "size": 10078
+    },
+    {
+      "attack_share": 0.4676987198571003,
+      "client": 8,
+      "size": 10077
+    },
+    {
+      "attack_share": 0.4676987198571003,
+      "client": 9,
+      "size": 10077
+    }
+  ],
+  "communication_bytes": 36820800,
+  "convergence_round": 1,
+  "experiment": "federated",
+  "input_dim": 10,
+  "local_epochs": 2,
+  "log_features": [],
+  "metrics": {
+    "accuracy": 0.9709863068069061,
+    "attack_recall": 0.4781906451566804,
+    "balanced_accuracy": 0.5810676248936271,
+    "binary_accuracy": 0.9755110140900972,
+    "binary_attack_recall": 0.9559099437148217,
+    "binary_normal_recall": 0.9925755438414137,
+    "confusion_matrix": [
+      [
+        13369,
+        50,
+        50,
+        0,
+        0
+      ],
+      [
+        208,
+        8893,
+        85,
+        0,
+        0
+      ],
+      [
+        100,
+        29,
+        2202,
+        0,
+        0
+      ],
+      [
+        199,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "flag_rates": {
+      "DoS": 0.9773568473764425,
+      "Normal": 0.007424456158586384,
+      "Probe": 0.9570999570999571,
+      "R2L": 0.0,
+      "U2R": 0.0
+    },
+    "macro_f1": 0.5800805201564925,
+    "per_class": {
+      "DoS": {
+        "f1": 0.9795131622425377,
+        "precision": 0.9911948283548818,
+        "recall": 0.968103635967777,
+        "support": 9186
+      },
+      "Normal": {
+        "f1": 0.9774447084628038,
+        "precision": 0.9627682557972058,
+        "recall": 0.9925755438414137,
+        "support": 13469
+      },
+      "Probe": {
+        "f1": 0.9434447300771208,
+        "precision": 0.9422336328626444,
+        "recall": 0.9446589446589446,
+        "support": 2331
+      },
+      "R2L": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 199
+      },
+      "U2R": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 10
+      }
+    },
+    "weighted_f1": 0.9669450427646449
+  },
+  "model": "dnn",
+  "model_bytes": 92052,
+  "n_components": 10,
+  "parameters": 23013,
+  "partition": "iid",
+  "partition_stats": {
+    "attack_shares": [
+      0.4645763048223854,
+      0.4645763048223854,
+      0.4720182575907918,
+      0.4638817225640008,
+      0.46993451081563803,
+      0.46011113316134156,
+      0.46507243500694584,
+      0.4586227426076602,
+      0.4676987198571003,
+      0.4676987198571003
+    ],
+    "clients": [
+      {
+        "attack_share": 0.4645763048223854,
+        "client": 0,
+        "counts": {
+          "DoS": 3705,
+          "Normal": 5396,
+          "Probe": 897,
+          "R2L": 72,
+          "U2R": 8
+        },
+        "size": 10078
+      },
+      {
+        "attack_share": 0.4645763048223854,
+        "client": 1,
+        "counts": {
+          "DoS": 3631,
+          "Normal": 5396,
+          "Probe": 955,
+          "R2L": 94,
+          "U2R": 2
+        },
+        "size": 10078
+      },
+      {
+        "attack_share": 0.4720182575907918,
+        "client": 2,
+        "counts": {
+          "DoS": 3749,
+          "Normal": 5321,
+          "Probe": 937,
+          "R2L": 68,
+          "U2R": 3
+        },
+        "size": 10078
+      },
+      {
+        "attack_share": 0.4638817225640008,
+        "client": 3,
+        "counts": {
+          "DoS": 3612,
+          "Normal": 5403,
+          "Probe": 980,
+          "R2L": 80,
+          "U2R": 3
+        },
+        "size": 10078
+      },
+      {
+        "attack_share": 0.46993451081563803,
+        "client": 4,
+        "counts": {
+          "DoS": 3730,
+          "Normal": 5342,
+          "Probe": 929,
+          "R2L": 74,
+          "U2R": 3
+        },
+        "size": 10078
+      },
+      {
+        "attack_share": 0.46011113316134156,
+        "client": 5,
+        "counts": {
+          "DoS": 3611,
+          "Normal": 5441,
+          "Probe": 934,
+          "R2L": 88,
+          "U2R": 4
+        },
+        "size": 10078
+      },
+      {
+        "attack_share": 0.46507243500694584,
+        "client": 6,
+        "counts": {
+          "DoS": 3695,
+          "Normal": 5391,
+          "Probe": 911,
+          "R2L": 76,
+          "U2R": 5
+        },
+        "size": 10078
+      },
+      {
+        "attack_share": 0.4586227426076602,
+        "client": 7,
+        "counts": {
+          "DoS": 3651,
+          "Normal": 5456,
+          "Probe": 881,
+          "R2L": 84,
+          "U2R": 6
+        },
+        "size": 10078
+      },
+      {
+        "attack_share": 0.4676987198571003,
+        "client": 8,
+        "counts": {
+          "DoS": 3684,
+          "Normal": 5364,
+          "Probe": 952,
+          "R2L": 74,
+          "U2R": 3
+        },
+        "size": 10077
+      },
+      {
+        "attack_share": 0.4676987198571003,
+        "client": 9,
+        "counts": {
+          "DoS": 3673,
+          "Normal": 5364,
+          "Probe": 949,
+          "R2L": 86,
+          "U2R": 5
+        },
+        "size": 10077
+      }
+    ],
+    "n_clients": 10,
+    "sizes": [
+      10078,
+      10078,
+      10078,
+      10078,
+      10078,
+      10078,
+      10078,
+      10078,
+      10077,
+      10077
+    ]
+  },
+  "pca_components": 10,
+  "pca_cumulative_variance": 0.869696794077754,
+  "protocol": "random",
+  "proximal_mu": 0.01,
+  "rounds": 20,
+  "rounds_log": [
+    {
+      "accuracy": 0.9424885890057552,
+      "communication_bytes": 1841040,
+      "loss": 0.2870595902582388,
+      "macro_f1": 0.5499379379287218,
+      "round": 1,
+      "seconds": 4.134885100000247
+    },
+    {
+      "accuracy": 0.957610637031157,
+      "communication_bytes": 3682080,
+      "loss": 0.17691656523103153,
+      "macro_f1": 0.5671283178515385,
+      "round": 2,
+      "seconds": 3.5511172999977134
+    },
+    {
+      "accuracy": 0.9648342925183568,
+      "communication_bytes": 5523120,
+      "loss": 0.14448184490994373,
+      "macro_f1": 0.5728439146712201,
+      "round": 3,
+      "seconds": 4.211744200001704
+    },
+    {
+      "accuracy": 0.9669775749156578,
+      "communication_bytes": 7364160,
+      "loss": 0.13019451625083203,
+      "macro_f1": 0.5745437879640665,
+      "round": 4,
+      "seconds": 3.4249255000031553
+    },
+    {
+      "accuracy": 0.968128596943838,
+      "communication_bytes": 9205200,
+      "loss": 0.12181223835749569,
+      "macro_f1": 0.5760367521156332,
+      "round": 5,
+      "seconds": 3.637506499995652
+    },
+    {
+      "accuracy": 0.9684064298471919,
+      "communication_bytes": 11046240,
+      "loss": 0.11580881646147953,
+      "macro_f1": 0.5763742705625552,
+      "round": 6,
+      "seconds": 3.0216632000010577
+    },
+    {
+      "accuracy": 0.9686048819210161,
+      "communication_bytes": 12887280,
+      "loss": 0.11117412361830017,
+      "macro_f1": 0.5765813216168656,
+      "round": 7,
+      "seconds": 5.440697699996235
+    },
+    {
+      "accuracy": 0.9688827148243699,
+      "communication_bytes": 14728320,
+      "loss": 0.10731747518386728,
+      "macro_f1": 0.577044857001204,
+      "round": 8,
+      "seconds": 6.980895699998655
+    },
+    {
+      "accuracy": 0.9689620956538996,
+      "communication_bytes": 16569360,
+      "loss": 0.10401192405259314,
+      "macro_f1": 0.5771256676774771,
+      "round": 9,
+      "seconds": 6.484605199999351
+    },
+    {
+      "accuracy": 0.9692002381424886,
+      "communication_bytes": 18410400,
+      "loss": 0.10111191325996094,
+      "macro_f1": 0.5774905633381134,
+      "round": 10,
+      "seconds": 7.097283200004313
+    },
+    {
+      "accuracy": 0.9696765231196666,
+      "communication_bytes": 20251440,
+      "loss": 0.09847066259965062,
+      "macro_f1": 0.5782040161001607,
+      "round": 11,
+      "seconds": 7.193935600000259
+    },
+    {
+      "accuracy": 0.9700337368525501,
+      "communication_bytes": 22092480,
+      "loss": 0.09595221617363492,
+      "macro_f1": 0.5787256256532854,
+      "round": 12,
+      "seconds": 4.7727701000039815
+    },
+    {
+      "accuracy": 0.9704306410001985,
+      "communication_bytes": 23933520,
+      "loss": 0.09351667660920883,
+      "macro_f1": 0.5792561851256977,
+      "round": 13,
+      "seconds": 3.942548599996371
+    },
+    {
+      "accuracy": 0.9705497122444929,
+      "communication_bytes": 25774560,
+      "loss": 0.09123655848130421,
+      "macro_f1": 0.579483995186722,
+      "round": 14,
+      "seconds": 3.8298301999966498
+    },
+    {
+      "accuracy": 0.9705100218297281,
+      "communication_bytes": 27615600,
+      "loss": 0.08904783460441089,
+      "macro_f1": 0.5795589741282365,
+      "round": 15,
+      "seconds": 3.743583399998897
+    },
+    {
+      "accuracy": 0.9706687834887875,
+      "communication_bytes": 29456640,
+      "loss": 0.08693476780381697,
+      "macro_f1": 0.5797807376842827,
+      "round": 16,
+      "seconds": 4.179553500005568
+    },
+    {
+      "accuracy": 0.9708672355626117,
+      "communication_bytes": 31297680,
+      "loss": 0.08489708998843723,
+      "macro_f1": 0.5800145622731582,
+      "round": 17,
+      "seconds": 4.160458699996525
+    },
+    {
+      "accuracy": 0.9709466163921413,
+      "communication_bytes": 33138720,
+      "loss": 0.08295444833867482,
+      "macro_f1": 0.5801222785077897,
+      "round": 18,
+      "seconds": 3.2931578000061563
+    },
+    {
+      "accuracy": 0.9709466163921413,
+      "communication_bytes": 34979760,
+      "loss": 0.08112722733569354,
+      "macro_f1": 0.5800962731507159,
+      "round": 19,
+      "seconds": 3.8014404000059585
+    },
+    {
+      "accuracy": 0.9709863068069061,
+      "communication_bytes": 36820800,
+      "loss": 0.0794144433066603,
+      "macro_f1": 0.5800805201564925,
+      "round": 20,
+      "seconds": 3.664018899995426
+    }
+  ],
+  "seed": 2,
+  "total_seconds": 90.60045830000308,
+  "use_pca": true,
+  "variant": "long"
+}

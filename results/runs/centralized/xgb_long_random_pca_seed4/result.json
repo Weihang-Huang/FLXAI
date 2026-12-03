@@ -1,0 +1,106 @@
+{
+  "experiment": "centralized",
+  "fit_seconds": 3.0546822999967844,
+  "inference_seconds": 0.046005100004549604,
+  "input_dim": 10,
+  "log_features": [],
+  "losses": [],
+  "metrics": {
+    "accuracy": 0.9949196269101012,
+    "attack_recall": 0.7210584135784107,
+    "balanced_accuracy": 0.77610428524687,
+    "binary_accuracy": 0.9950783885691605,
+    "binary_attack_recall": 0.9936892375916766,
+    "binary_normal_recall": 0.9962877719207068,
+    "confusion_matrix": [
+      [
+        13419,
+        25,
+        18,
+        7,
+        0
+      ],
+      [
+        29,
+        9155,
+        2,
+        0,
+        0
+      ],
+      [
+        16,
+        0,
+        2315,
+        0,
+        0
+      ],
+      [
+        20,
+        0,
+        0,
+        178,
+        1
+      ],
+      [
+        9,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "flag_rates": {
+      "DoS": 0.9968430219899848,
+      "Normal": 0.003712228079293192,
+      "Probe": 0.9931359931359931,
+      "R2L": 0.8994974874371859,
+      "U2R": 0.1
+    },
+    "macro_f1": 0.7818623517842117,
+    "per_class": {
+      "DoS": {
+        "f1": 0.9969508875095284,
+        "precision": 0.9972766884531591,
+        "recall": 0.9966252993686044,
+        "support": 9186
+      },
+      "Normal": {
+        "f1": 0.9954009346487649,
+        "precision": 0.9945156747943378,
+        "recall": 0.9962877719207068,
+        "support": 13469
+      },
+      "Probe": {
+        "f1": 0.992284612087441,
+        "precision": 0.9914346895074947,
+        "recall": 0.9931359931359931,
+        "support": 2331
+      },
+      "R2L": {
+        "f1": 0.9246753246753247,
+        "precision": 0.956989247311828,
+        "recall": 0.8944723618090452,
+        "support": 199
+      },
+      "U2R": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 10
+      }
+    },
+    "weighted_f1": 0.9947240270622328
+  },
+  "model": "xgb",
+  "model_bytes": null,
+  "n_components": 10,
+  "n_test": 25195,
+  "n_train": 100778,
+  "parameters": null,
+  "pca_components": 10,
+  "pca_cumulative_variance": 0.8699083477258682,
+  "protocol": "random",
+  "seed": 4,
+  "use_pca": true,
+  "variant": "long"
+}

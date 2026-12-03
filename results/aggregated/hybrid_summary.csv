@@ -1,0 +1,7 @@
+model,setting,macro_f1_mean,macro_f1_std,attack_recall_mean,normal_recall_mean,attack_precision_mean,n_seeds
+central_xgb_log,ML only,0.803815,,0.6773,0.9715,0.9693,1
+central_xgb_log,rules only,0.857097,,0.7863,0.9512,0.9551,1
+central_xgb_log,hybrid (XGB + rules),0.935780,0.005494,0.939936,0.932921,0.948761,5
+fedavg_binary_long,hybrid (FedAvg + rules),0.909688,0.006692,0.930725,0.886459,0.915485,5
+fedavg_binary_short,hybrid (FedAvg + rules),0.909324,0.005095,0.929744,0.886891,0.915699,5
+central_xgb_log,hybrid (training/domain-only rules),0.902324,,0.860594,0.958810,0.965000,1

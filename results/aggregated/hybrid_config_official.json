@@ -1,0 +1,22 @@
+{
+  "protocol": "official",
+  "model": "xgboost_binary",
+  "preprocessing": "log1p(duration, src_bytes, dst_bytes); one-hot; MinMax; no PCA",
+  "threshold_seed0": 0.46,
+  "validation_macro_f1_seed0": 0.9990029293180769,
+  "rule_set": "rules_high_mailbomb_snmptight",
+  "rules": [
+    "guest_login",
+    "failed_logins",
+    "r2l_session",
+    "u2r_privilege",
+    "probe_zero",
+    "dos_errors",
+    "dos_count",
+    "apache_like",
+    "processtable_like",
+    "httptunnel_like",
+    "mailbomb_like",
+    "snmp_tight"
+  ]
+}

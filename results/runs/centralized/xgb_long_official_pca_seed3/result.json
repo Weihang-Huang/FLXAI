@@ -1,0 +1,106 @@
+{
+  "experiment": "centralized",
+  "fit_seconds": 3.6062630000014906,
+  "inference_seconds": 0.04119450000143843,
+  "input_dim": 10,
+  "log_features": [],
+  "losses": [],
+  "metrics": {
+    "accuracy": 0.7642831795599716,
+    "attack_recall": 0.40369413277042265,
+    "balanced_accuracy": 0.5175593634709978,
+    "binary_accuracy": 0.7794091554293825,
+    "binary_attack_recall": 0.632899555832619,
+    "binary_normal_recall": 0.9730202862732983,
+    "confusion_matrix": [
+      [
+        9449,
+        45,
+        208,
+        7,
+        2
+      ],
+      [
+        1632,
+        5761,
+        65,
+        0,
+        0
+      ],
+      [
+        533,
+        173,
+        1715,
+        0,
+        0
+      ],
+      [
+        2443,
+        0,
+        7,
+        300,
+        4
+      ],
+      [
+        103,
+        0,
+        87,
+        5,
+        5
+      ]
+    ],
+    "flag_rates": {
+      "DoS": 0.7811745776347546,
+      "Normal": 0.026979713726701677,
+      "Probe": 0.7798430400660884,
+      "R2L": 0.11292665214233842,
+      "U2R": 0.485
+    },
+    "macro_f1": 0.5307914932137834,
+    "per_class": {
+      "DoS": {
+        "f1": 0.8574830691374563,
+        "precision": 0.9635390533534036,
+        "recall": 0.7724591043175114,
+        "support": 7458
+      },
+      "Normal": {
+        "f1": 0.7916719031460768,
+        "precision": 0.6673022598870056,
+        "recall": 0.9730202862732983,
+        "support": 9711
+      },
+      "Probe": {
+        "f1": 0.761714412613813,
+        "precision": 0.8237271853986552,
+        "recall": 0.7083849648905411,
+        "support": 2421
+      },
+      "R2L": {
+        "f1": 0.19569471624266144,
+        "precision": 0.9615384615384616,
+        "recall": 0.10893246187363835,
+        "support": 2754
+      },
+      "U2R": {
+        "f1": 0.04739336492890995,
+        "precision": 0.45454545454545453,
+        "recall": 0.025,
+        "support": 200
+      }
+    },
+    "weighted_f1": 0.7308182707387691
+  },
+  "model": "xgb",
+  "model_bytes": null,
+  "n_components": 10,
+  "n_test": 22544,
+  "n_train": 125973,
+  "parameters": null,
+  "pca_components": 10,
+  "pca_cumulative_variance": 0.8696797331795096,
+  "protocol": "official",
+  "seed": 3,
+  "use_pca": true,
+  "variant": "long"
+}
